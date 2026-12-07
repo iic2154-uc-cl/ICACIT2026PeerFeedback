@@ -17,11 +17,14 @@ This repository contains 3 files, each with the complete prompt and configuratio
 If you use this repository, please cite:
 
 ```bibtex
-@inproceedings{burgos2026generativeAI,
-	title     = {Using Generative AI to Scale Peer Feedback in Software Engineering Capstone Courses},
-	author    = {Burgos-Mart{\'\i}nez, Sebasti{\'a}n A and Neyem, Andres and Mendoza, Marcelo},
-	booktitle = {Proceedings of the 2026 International Symposium on Accreditation of Engineering and Computing Education (ICACIT)},
-	year      = {2026}
+@inproceedings{burgos2026PeerFeedback,
+  title={Using Generative AI to Scale Peer Feedback in Software Engineering Capstone Courses},
+  author={Burgos-Mart{\'\i}nez, Sebasti{\'a}n A and Neyem, Andres and Mendoza, Marcelo},
+  booktitle={2026 International Symposium on Accreditation of Engineering and Computing Education (ICACIT)},
+  pages={1--6},
+  year={2026},
+  organization={IEEE}
+  doi={10.1109/ICACIT71935.2026.11792290}
 }
 ```
 
