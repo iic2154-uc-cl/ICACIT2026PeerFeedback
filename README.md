@@ -23,7 +23,7 @@ If you use this repository, please cite:
   booktitle={2026 International Symposium on Accreditation of Engineering and Computing Education (ICACIT)},
   pages={1--6},
   year={2026},
-  organization={IEEE}
+  organization={IEEE},
   doi={10.1109/ICACIT71935.2026.11792290}
 }
 ```
